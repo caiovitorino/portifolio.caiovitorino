@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>portífolio</title>
+</head>
+
+<body>
+    <div class="particulas"></div>
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">inicio</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">sobre</a>
+            </li>
+            <li>
+                <a href="#protejos" class="menu-link">projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">contato</a>
+            </li>
+
+        </ul>
+    </nav>
+    <main id="inicio" class="cabecalho">
+        <img src="img/caio sentado no banco.jpeg" alt="foto caio" class="foto-perfil">
+        <h1 class="nome-perfil">Caio Vitorino</h1>
+        <p class="paragrafo-sub-titulo">desenvolvedor FullStack</p>
+
+    </main>
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">olá! Sou um desenvolvedor fullstack com um forte interesse em arquitetar e
+                implementar soluções web completas, abrangendo tanto o desenvolvimento front-end quanto o back-end.
+                Busco aprimorar continuamente minhas habilidades e conhecimentos na área.</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="img/Captura de tela 2026-03-12 232522.png" alt="projeto 1" class="protejos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">loja virtual</h3>
+                    <p class="paragrafo-projetos"> Tenho experiência websites de loja virtual, criando plataformas modernas, funcionais e fáceis de usar. Tenho conhecimento na criação de páginas organizadas, com design atrativo e navegação simples, que ajudam a destacar produtos e melhorar a experiência do cliente. Meu objetivo é construir lojas virtuais que sejam rápidas, seguras e eficientes, contribuindo para o crescimento das vendas online. 
+</p>
+                </div>
+
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/Captura de Tela (3).png" alt="projeto 1" class="protejos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">websites responsivos</h3>
+                    <p class="paragrafo-projetos">Tenho experiência no desenvolvimento de sites e portfólios responsivos, que se adaptam perfeitamente a diferentes dispositivos, como celulares, tablets e computadores. Crio páginas com design moderno, navegação intuitiva e carregamento rápido, garantindo uma boa experiência para todos os usuários. Meu foco é entregar sites profissionais, visualmente atraentes e funcionais, ajudando a destacar projetos, trabalhos e a presença online. 
+</p>
+                </div>
+
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/loagin....jfif" alt="projeto 1" class="protejos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">loading...</h3>
+                    <p class="paragrafo-projetos">Tenho planos de continuar evoluindo na área de desenvolvimento web, buscando aprender novas tecnologias e aprimorar minhas habilidades na criação de sites cada vez mais modernos e eficientes.</p>
+                </div>
+
+            </div>
+        </div>
+    
+
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em contato</h2>
+        <form class="formulario-contato" id="formulario">
+            <div class="grupo-form">
+                <input placeholder="nome" class="campo-form">
+             </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+
+    </section>
+
+    <script>
+        const nome = document.getElementById('nome');
+        const mensagem = document.getElementById('mensagem');
+        const telefone = '5571987736108'
+        const texto = `Olá! me chamo ${Caio}, ${para mais informações entre em contato}`
+    </script>
+
+</body>
+
+</html>
